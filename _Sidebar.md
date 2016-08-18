@@ -1,5 +1,7 @@
 **WIKI*
 
-*[HOME](https://github.com/Wardzik/CSGOCFG)
+* [HOME](https://github.com/Wardzik/CSGOCFG)
 
 ** Getting Started **
+
+***
