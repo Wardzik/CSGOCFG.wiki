@@ -1,13 +1,11 @@
-### Bind and scripts 
+### Bind and Scripts ###
 
-* Fire + duck
-`bind "key" "+FireDuck"`
+_Pattern: BIND "KEY(K)" "Name Scirpt(S)"_ 
+##
+_(K)= KEY (S)=Script_
 
-* Show netgraph when checking scoreboard
-> +scorenet
-### example`bind "TAB" "+scorenet"`
+**Increase Decrease Radar Size**
+* **(S)** _"++radar;+lookatweapon"_ || _example_ `bind "f" "+radar;+lookatweapon"`
 
-* Jump + duck 
-`bind "key" "+JumpDuck"`
 
-* 
+
