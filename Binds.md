@@ -3,8 +3,11 @@
 * Fire + duck
 `bind "key" "+FireDuck"`
 
-* Scores + fps
-`bind "key" "+TableScores"`
+* Show netgraph when checking scoreboard
+> +scorenet
+### example`bind "TAB" "+scorenet"`
 
 * Jump + duck 
 `bind "key" "+JumpDuck"`
+
+* 
