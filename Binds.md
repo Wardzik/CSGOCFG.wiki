@@ -2,13 +2,20 @@
 
 _Pattern: BIND "KEY(K)" "Name Scirpt(S)"_ 
 ##
-_(K)= KEY (S)=Script_
+_(K)= KEY (S)=Script (o)=Option_
 
 **Increase Decrease Radar Size**
-* **(S)** _"++radar;+lookatweapon"_ || _example_ `bind "(K)" "+radar;+lookatweapon"`
+* **(S)** _"+radar;+lookatweapon"_ || _example_ `bind "(K)" "+radar;+lookatweapon"`
 
 **When we attack to enemy this we duck**
-* **(S)** _"+DuckFire"_ || _example_ `bind "Mouse1" "+DuckFire"`
+* **(S)** _"+DuckFire"_ || _example_ `BIND "MOUSE1" "+DuckFire"`
+
+**Give Bomb and drop**
+* **(S)** _"+BombDrop"_ || _example_ `BIND "5" "USE WEAPON_C4;DROP"`
+* Give Bomb and drop + message
+* **(S/O)** _"+BombDrop;SAY_TEAM DROPPING BOMB"_
+
+
 
 
 
