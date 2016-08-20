@@ -5,6 +5,7 @@ _Pattern: BIND "KEY(K)" "Name Scirpt(S)"_
 _(K)= KEY (S)=Script (o)=Option_
 
 **Increase Decrease Radar Size**
+
 [Video](https://youtu.be/LdTuZUnEGu4)
 * **(S)** _"+radar;+lookatweapon"_ || _example_ `bind "(K)" "+radar;+lookatweapon"`
 
