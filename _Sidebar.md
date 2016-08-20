@@ -5,5 +5,5 @@
 **Getting Started**
 
 * [Installing](https://github.com/Wardzik/CSGOCFG/wiki/Installing)
-* [How to add script](https://www.google.pl)
+* [How to add script](https://github.com/Wardzik/CSGOCFG/wiki/)
 * [Binds](https://github.com/Wardzik/CSGOCFG/wiki/Binds)
