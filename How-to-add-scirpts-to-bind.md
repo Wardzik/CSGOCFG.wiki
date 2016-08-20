@@ -34,4 +34,6 @@ We write comand ```bind "your key" "name script"```
 
 **Example:**  _bind "5" "+DropBomb"_
 
+**[Video](https://youtu.be/AwnBoF-ZNRQ)**
+
 You can find all scripts in [link](https://github.com/Wardzik/CSGOCFG/wiki/Binds)
