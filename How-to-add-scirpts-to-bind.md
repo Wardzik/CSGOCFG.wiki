@@ -28,7 +28,7 @@ exec scripts.cfg
 
 ```
 
-So where is the inscription "//your command" I cant add bin 
+So where is the inscription "//your command" I can add binds 
 
 We write comand ```bind "your key" "name script"```
 
